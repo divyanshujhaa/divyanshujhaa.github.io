@@ -1451,7 +1451,7 @@ html.embed section.alt{background:transparent}
   <div class="wrap">
     <a href="#overview">Overview</a><a href="#problem">Problem</a><a href="#modules">Modules</a>
     <a href="#contribution">Characterization</a><a href="#stack">Tech Stack</a><a href="#dataset">Dataset</a>
-    <a href="#pipeline">Pipeline</a><a href="#results">Results</a><a href="#visuals">Visuals</a>
+    <a href="#pipeline">Pipeline</a><a href="#results">Results</a>
     <a href="#challenges">Challenges</a><a href="#limitations">Limitations</a><a href="#future">Future Scope</a>
   </div>
 </div>
@@ -1608,25 +1608,9 @@ html.embed section.alt{background:transparent}
   </div>
 </section>
 
-<section class="block" id="visuals">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="tag">09 — Visual Results</div>
-      <h2 class="title">From SAR Scene to Measured Spill</h2>
-    </div>
-    <div class="grid g3" id="shots">
-      <figure class="shot reveal"><div class="frame"><div class="ph"><span>Image to be added</span><code>assets/jalrakshak/01-sar-input.png</code></div><img src="assets/jalrakshak/01-sar-input.png" alt="SAR input imagery" onclick="openShot(this)"></div><figcaption><b>SAR Input Imagery</b>Original satellite radar scene</figcaption></figure>
-      <figure class="shot reveal"><div class="frame"><div class="ph"><span>Image to be added</span><code>assets/jalrakshak/02-ground-truth.png</code></div><img src="assets/jalrakshak/02-ground-truth.png" alt="Ground-truth mask" onclick="openShot(this)"></div><figcaption><b>Ground-Truth Mask</b>Reference oil spill annotation</figcaption></figure>
-      <figure class="shot reveal"><div class="frame"><div class="ph"><span>Image to be added</span><code>assets/jalrakshak/03-predicted.png</code></div><img src="assets/jalrakshak/03-predicted.png" alt="Predicted segmentation" onclick="openShot(this)"></div><figcaption><b>Predicted Segmentation</b>Mask predicted by the U-Net model</figcaption></figure>
-      <figure class="shot reveal"><div class="frame"><div class="ph"><span>Image to be added</span><code>assets/jalrakshak/04-components.png</code></div><img src="assets/jalrakshak/04-components.png" alt="Connected components" onclick="openShot(this)"></div><figcaption><b>Connected Components</b>Individual spill regions identified</figcaption></figure>
-      <figure class="shot reveal"><div class="frame"><div class="ph"><span>Image to be added</span><code>assets/jalrakshak/05-annotated.png</code></div><img src="assets/jalrakshak/05-annotated.png" alt="Annotated spill characterization" onclick="openShot(this)"></div><figcaption><b>Annotated Characterization</b>Spills with measured area, size and centroid</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="block alt" id="challenges">
+<section class="block" id="challenges">
   <div class="wrap reveal">
-    <div class="tag">10 — Challenges</div>
+    <div class="tag">09 — Challenges</div>
     <h2 class="title">Challenges Addressed</h2>
     <ul class="obj">
       <li>Rebuilding consistent full-scene predictions from 16 patches per 2048×2048 image.</li>
@@ -1638,9 +1622,9 @@ html.embed section.alt{background:transparent}
   </div>
 </section>
 
-<section class="block" id="limitations">
+<section class="block alt" id="limitations">
   <div class="wrap reveal">
-    <div class="tag">11 — Limitations</div>
+    <div class="tag">10 — Limitations</div>
     <h2 class="title">Current Limitations</h2>
     <ul class="lim">
       <li>All measurements are experimental predictions; they are not independently confirmed real-world oil spill measurements.</li>
@@ -1651,9 +1635,9 @@ html.embed section.alt{background:transparent}
   </div>
 </section>
 
-<section class="block alt" id="future">
+<section class="block" id="future">
   <div class="wrap reveal">
-    <div class="tag">12 — Future Scope</div>
+    <div class="tag">11 — Future Scope</div>
     <h2 class="title">Proposed Improvements</h2>
     <p class="lead" style="margin-bottom:.5rem">The items below are proposals and are <b style="color:var(--text)">not</b> part of the current results.</p>
     <ul class="fut">
